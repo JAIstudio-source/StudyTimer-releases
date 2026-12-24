@@ -1,0 +1,5 @@
+# Upload APKs as GitHub Releases assets, not git commits.
+*.apk
+*.aab
+.DS_Store
+Thumbs.db

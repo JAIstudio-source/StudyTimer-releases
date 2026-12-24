@@ -1,0 +1,7 @@
+{
+    "apkUrl": "https://github.com/JAIstudio-source/studytimer-releases/releases/latest/download/StudyTimer-release.apk",
+    "url": "https://studytimer.site/?download=true",
+    "versionCode": 55,
+    "versionName": "3.4.1",
+    "releaseNotes": "fixed leaderboard related issue, fixed minor bugs"
+}
